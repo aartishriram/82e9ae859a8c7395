@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.01 BD 1080p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Signs & Songs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8ef298e9ef533ece_eng_0.ass
+Filename: 8ef298e9ef533ece_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8bc1d4efcccfa2c5_eng_1.ass
+Filename: 8bc1d4efcccfa2c5_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/716d7aa420937dc6_eng_2.ass
+Filename: 716d7aa420937dc6_eng_2.ass
+
+--------------------------------------------------------------------------------
+
